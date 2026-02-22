@@ -138,10 +138,7 @@ function DebriefView({ onSave }) {
 
   useEffect(() => {
     if (speech.transcript) {
-      setInputValue((prev) => {
-        const base = prev.endsWith(" ") ? prev : prev ? prev + " " : "";
-        return base + speech.transcript;
-      });
+      setInputValue(speech.transcript);
     }
   }, [speech.transcript]);
 
